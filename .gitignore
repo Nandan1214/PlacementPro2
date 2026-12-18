@@ -1,5 +1,28 @@
+# IntelliJ IDEA
 .idea/
 *.iml
+
+# Java and Maven
 target/
+*.class
+
+# React
+node_modules/
+dist/
+
+# Local database
 data/
+*.mv.db
+*.trace.db
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

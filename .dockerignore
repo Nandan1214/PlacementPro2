@@ -1,5 +1,12 @@
-.idea/
-*.iml
-target/
-data/
-.env
+.git
+.idea
+**/*.iml
+**/node_modules
+**/dist
+**/target
+**/data
+**/*.mv.db
+**/*.trace.db
+**/.env
+**/.env.*
+**/*.log
